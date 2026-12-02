@@ -1,12 +1,12 @@
 {
-  "skill_version": "2026.11.23.6",
+  "skill_version": "2026.12.03.3",
   "tables_version": "2026.11.18.1",
   "package": "fenjing-yym.zip",
-  "sha256": "c5c5e28280ae78971461c17149ad13c833198588728c00eea014a87f531bcfa6",
-  "size": 299744,
-  "files": 53,
-  "published_at": "2026-11-23T22:58:16+08:00",
-  "notes": "暴力改写改为强制隐晦：写稿即用隐晦句库（10条可直接抄），画面不留耳光/巴掌/掐/血等原词；audit 原词一律硬错，不再给建议档",
+  "sha256": "7eaed1ca24eda4b89e8ccb5ab7f9410b3cad02da584aef87c375134a52ac8373",
+  "size": 305647,
+  "files": 54,
+  "published_at": "2026-12-03T00:16:10+08:00",
+  "notes": "结构优化：新增加载矩阵（每步只读指定文件，避免误读全部 core）；character.md 补入建卡流程（此前未被引用，建卡规则缺口）；短剧相关规则已移除",
   "package_url": "https://raw.githubusercontent.com/CHJC1206/fenjing-yym-release/main/fenjing-yym.zip",
   "source": "publish_release.py"
 }
